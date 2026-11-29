@@ -5,7 +5,7 @@ import time
 
 import telebot
 
-TOKEN = os.environ.get("BOT_TOKEN")
+TOKEN = os.environ.get("9118083965:AAEwBG1YGoFPalW5TEF9lqkr7VeVvxhZGA4")
 if not TOKEN:
     sys.exit("BOT_TOKEN environment variable is not set")
 
